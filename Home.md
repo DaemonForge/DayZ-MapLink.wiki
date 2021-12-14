@@ -63,3 +63,5 @@ This controls all possible ways to be able to pay for transport (if so wished).
     MoneyValues: Comma seperated Array of Item, value pairs
             Item: Monetary Items name (i.e. MoneyRubble100)
             Value: The value of said item (i.e. 100)
+
+Created by F00
